@@ -62,7 +62,7 @@ function App() {
   }
   return (
     <>
-      <div className="container">
+      <div className="container todoApp">
           <h1>TODO App</h1>
 
           <div className="inputBox">
@@ -70,7 +70,7 @@ function App() {
             <button onClick={fnAddTask}>Add</button>
           </div>
 
-          <ul>
+          <ul className="todoList">
             { list.map((item) => (
               <li key={item.id} className={item.done?'done':''}>
                 {item.task} <div className="actionBtnWrapper">
